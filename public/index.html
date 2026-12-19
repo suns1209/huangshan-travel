@@ -1,162 +1,148 @@
 <!doctype html>
 <html lang="zh-CN">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>黄山三日手册 · 丁丁与小孙</title>
-<meta name="theme-color" content="#1f2a30">
-<style>
-:root{--bg:#eceee9;--card:#fafaf6;--ink:#1f2a30;--mute:#56646a;--line:#cdd3cd;--d1:#2f5d8a;--d2:#3b7a57;--d3:#8a4a6b;--seal:#b23a30;--hero:#1f2a30;--hi:#f2f3ee}
-@media(prefers-color-scheme:dark){:root{--bg:#101518;--card:#1a2125;--ink:#e6e9e4;--mute:#9aa6aa;--line:#2e393e;--d1:#82b4e4;--d2:#82c9a0;--d3:#dc96ba;--seal:#e5695c;--hero:#0a0d0f}}
-*{box-sizing:border-box}
-html{scroll-padding-top:env(safe-area-inset-top,0px)}
-body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.65 system-ui,"PingFang SC","Microsoft YaHei",sans-serif;padding:env(safe-area-inset-top,0px) 0 env(safe-area-inset-bottom,0px)}
-main{max-width:640px;margin:0 auto;padding:12px 14px 40px}
-h1,h2,.num{font-family:"Songti SC","STSong","Noto Serif CJK SC","Source Han Serif SC",serif}
-h2{font-size:20px;margin:30px 0 10px;letter-spacing:.06em}
-a{color:var(--d1)}
-.hero{background:var(--hero);color:var(--hi);border-radius:4px 22px 4px 22px;padding:18px 18px 16px;position:relative}
-.hero small{opacity:.7}
-.hero h1{margin:4px 0 2px;font-size:22px;font-weight:700}
-.cd{display:flex;gap:8px;margin:12px 0 6px}
-.cd div{flex:1;text-align:center;border-top:2px solid var(--seal);padding-top:4px}
-.cd b{display:block;font:700 38px/1.1 "Songti SC","Noto Serif CJK SC",serif;font-variant-numeric:tabular-nums}
-.cd span{font-size:12px;opacity:.7}
-.card{background:var(--card);border:1px solid var(--line);border-radius:6px;padding:12px 14px;margin:10px 0}
-.card h3{margin:0 0 4px;font-size:16px}
-.card p{margin:2px 0;color:var(--mute)}
-.card p b{color:var(--ink)}
-svg{width:100%;height:auto;display:block}
-.map{background:var(--card);border:1px solid var(--line);border-radius:6px;padding:6px}
-.lg{display:flex;gap:14px;flex-wrap:wrap;font-size:13px;margin:6px 4px 2px}
-.lg i{display:inline-block;width:18px;height:4px;border-radius:2px;vertical-align:middle;margin-right:5px}
-details{background:var(--card);border:1px solid var(--line);border-radius:6px;margin:12px 0;overflow:hidden}
-summary{cursor:pointer;list-style:none;padding:12px 14px;border-left:6px solid var(--c);display:flex;justify-content:space-between;gap:8px;align-items:center}
-summary::-webkit-details-marker{display:none}
-summary b{font:700 18px "Songti SC","Noto Serif CJK SC",serif}
-summary em{font-style:normal;color:var(--mute);font-size:13px}
-.body{padding:2px 14px 14px}
-.row{display:grid;grid-template-columns:54px 1fr;gap:10px;padding:9px 0;border-top:1px dashed var(--line)}
-.row .t{font:700 15px "Songti SC","Noto Serif CJK SC",serif;color:var(--c);font-variant-numeric:tabular-nums}
-.row .x{min-width:0}
-.tag{display:inline-block;font-size:12px;color:#fff;background:var(--seal);border-radius:3px;padding:0 6px;margin-left:6px;vertical-align:1px}
-.go{display:inline-block;margin-left:6px;font-size:13px;text-decoration:none;border:1px solid var(--c);color:var(--c);border-radius:12px;padding:0 9px;white-space:nowrap}
-.legs{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0}
-.legs a{border:1px solid var(--c);color:var(--c);border-radius:14px;padding:3px 11px;text-decoration:none;font-size:13px}
-.legs a.first{background:var(--c);color:var(--card)}
-ul{padding-left:20px;margin:6px 0}
-li{margin:5px 0}
-.note{color:var(--mute);font-size:13px;margin:6px 2px}
-@media(prefers-reduced-motion:no-preference){details[open] .body{animation:o .2s ease-out}@keyframes o{from{opacity:.4}to{opacity:1}}}
-</style>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#f3f6f2">
+  <meta name="format-detection" content="telephone=no">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <title>AI 旅行网页模板</title>
+  <link rel="stylesheet" href="styles.css?v=20260910-3">
+  <link rel="stylesheet" href="ledger.css?v=20260910-2">
+  <script src="runtime-storage.js?v=20260910-2" defer></script>
+  <script src="overview-map.js?v=20260910-2" defer></script>
+  <script src="route-ui.js?v=20260910-2" defer></script>
+  <script src="app.js?v=20260910-4" defer></script>
+  <script src="ticket-pdf-preview.js?v=20260910-2" defer></script>
+  <script src="ledger.js?v=20260910-3" defer></script>
+  <script src="site-navigation.js?v=20260910-2" defer></script>
 </head>
-<body><main>
-<section class="hero" aria-live="off">
-<small>此刻关注</small>
-<h1 id="nx">加载中</h1>
-<small id="nt"></small>
-<div class="cd"><div><b id="d">0</b><span>天</span></div><div><b id="h">0</b><span>时</span></div><div><b id="m">0</b><span>分</span></div><div><b id="s">0</b><span>秒</span></div></div>
-<small>所有时间均为北京时间(UTC+8)</small>
-</section>
+<body>
+  <a class="skip-link" id="skip-link" href="#main">跳到主要内容</a>
+  <header class="topbar" id="topbar">
+    <a class="wordmark" id="wordmark" href="#top" aria-label="返回顶部"></a>
+    <nav class="primary-navigation" aria-label="主要模块">
+      <details class="travel-navigation" id="travel-navigation" hidden>
+        <summary id="travel-navigation-trigger">旅行信息</summary>
+        <div class="travel-navigation-menu" role="menu" aria-label="旅行信息栏目">
+          <a href="#flights" role="menuitem" data-module="flights" hidden>航班</a>
+          <a href="#route" role="menuitem" data-module="overview" hidden>路线</a>
+          <a href="#itinerary" role="menuitem" data-module="itinerary" hidden>行程</a>
+          <a href="#drive" role="menuitem" data-module="driving" hidden>自驾</a>
+          <a href="#prep" role="menuitem" data-module="todo" hidden>Todo</a>
+        </div>
+      </details>
+      <a class="primary-navigation__ledger" id="ledger-navigation-link" href="#ledger" data-module="ledger" hidden>记账</a>
+    </nav>
+  </header>
 
-<h2>行程总览</h2>
-<div class="map" id="ov"></div>
-<div class="lg"><span><i style="background:var(--d1)"></i>12/31 周四</span><span><i style="background:var(--d2)"></i>1/1 周五</span><span><i style="background:var(--d3)"></i>1/2 周六</span></div>
+  <main id="main" data-site-view="travel">
+    <section class="hero" id="top" aria-labelledby="trip-title">
+      <div class="hero__eyebrow" id="trip-eyebrow"></div>
+      <h1 id="trip-title">正在载入旅程</h1>
+      <p class="hero__date" id="trip-date"></p>
+    </section>
 
-<h2>已确认</h2>
-<div id="ok"></div>
+    <section class="section flights-section" id="flights" aria-labelledby="flights-title" data-module="flights" hidden>
+      <div class="section-heading">
+        <div>
+          <p class="section-kicker">BOARDING</p>
+          <h2 id="flights-title">航班行程</h2>
+        </div>
+        <p class="section-index" id="flight-index" aria-live="polite">1 / 3</p>
+      </div>
+      <div class="flight-carousel" id="flight-carousel" aria-label="航班卡片，可左右滑动"></div>
+      <div class="carousel-dots" id="flight-dots" aria-hidden="true"></div>
+    </section>
 
-<h2>逐日行程</h2>
-<div id="days"></div>
+    <section class="section route-section" id="route" aria-labelledby="route-title" data-module="overview" hidden>
+      <div class="section-heading">
+        <div>
+          <p class="section-kicker">THE WHOLE JOURNEY</p>
+          <h2 id="route-title">本次旅程</h2>
+        </div>
+        <span class="soft-label" id="route-day-count"></span>
+      </div>
+      <div id="route-explorer"></div>
+      <p class="route-caption">路线为行程示意，实际驾驶和步行请使用当天的 Google Maps 导航。</p>
+    </section>
 
-<h2>待办</h2>
-<div class="card"><ul id="todo"></ul></div>
+    <section class="section itinerary-section" id="itinerary" aria-labelledby="itinerary-title" data-module="itinerary" hidden>
+      <div class="section-heading">
+        <div>
+          <p class="section-kicker">DAY BY DAY</p>
+          <h2 id="itinerary-title">每日行程</h2>
+        </div>
+        <span class="soft-label" id="day-count"></span>
+      </div>
+      <div class="timeline" id="timeline"></div>
+    </section>
 
-<h2>实用贴士</h2>
-<div class="card"><ul id="tips"></ul></div>
-</main>
-<script>
-"use strict";
-var A=function(k){return"https://uri.amap.com/search?keyword="+encodeURIComponent(k)+"&callnative=1"};
-var EV=[["小孙抵达黄山北","2026-12-31T13:47+08:00"],["丁丁抵达黄山北","2026-12-31T16:11+08:00"],["西溪南奇妙夜岸上观演","2026-12-31T18:00+08:00"],["打车去潜口上车点","2027-01-01T06:35+08:00"],["07:11 巴士去黄山南大门","2027-01-01T07:11+08:00"],["玉屏索道上山","2027-01-01T09:00+08:00"],["16:40 前到云谷索道站","2027-01-01T16:40+08:00"],["西递坐巴士去黄山北","2027-01-02T15:55+08:00"],["丁丁 G602 发车","2027-01-02T17:52+08:00"],["小孙 G1273 发车","2027-01-02T18:02+08:00"]];
-var P={bn:[50,236,"黄山北站"],xx:[108,200,"西溪南"],qk:[150,160,"潜口"],nd:[222,118,"南大门"],ys:[284,56,"玉屏"],yg:[336,96,"云谷"],xd:[308,214,"西递"],lc:[362,256,"卢村"]};
-var R=[[1,"M50,236 C70,226 92,216 108,200"],[2,"M108,200 C122,182 134,168 150,160 S200,134 222,118"],[2,"M222,118 C244,98 264,82 284,56"],[2,"M284,56 C304,50 322,70 336,96"],[2,"M336,96 C344,150 330,182 308,214"],[3,"M308,214 C330,232 346,246 362,256"],[3,"M308,214 C220,262 120,268 50,236"]];
-var COL={1:"var(--d1)",2:"var(--d2)",3:"var(--d3)"};
-function map(day){
-var s='<svg viewBox="0 0 400 300" role="img" aria-label="路线示意图"><path d="M236,70 l22,-34 l14,18 l12,-26 l18,24 l14,-14 l20,32" fill="none" stroke="var(--mute)" stroke-width="1.5" stroke-linejoin="round" opacity=".5"/>';
-R.forEach(function(r){var on=!day||day==r[0];s+='<path d="'+r[1]+'" fill="none" stroke="'+COL[r[0]]+'" stroke-width="'+(on?3.5:2)+'" stroke-linecap="round" stroke-dasharray="'+(r[1].indexOf("336,96 C344")>-1||r[1].indexOf("C220,262")>-1?"2 7":"none")+'" opacity="'+(on?1:.22)+'"/>'});
-for(var k in P){var p=P[k];s+='<circle cx="'+p[0]+'" cy="'+p[1]+'" r="5" fill="var(--card)" stroke="var(--ink)" stroke-width="2"/><text x="'+(p[0]+8)+'" y="'+(p[1]-8)+'" font-size="13" fill="var(--ink)">'+p[2]+'</text>'}
-if(!day||day==1)s+='<text x="62" y="222" font-size="12" fill="var(--d1)">12/31住绿绕人家</text>';
-if(!day||day>=2)s+='<text x="248" y="236" font-size="12" fill="var(--d2)">1/1住青山逸舍</text>';
-return s+'</svg>'}
-document.getElementById("ov").innerHTML=map(0);
+    <section class="section drive-section" id="drive" aria-labelledby="drive-title" data-module="driving" hidden>
+      <div class="section-heading">
+        <div>
+          <p class="section-kicker">ON THE ROAD</p>
+          <h2 id="drive-title">自驾信息</h2>
+        </div>
+        <span class="soft-label" id="rental-provider-label">RENTAL</span>
+      </div>
+      <div id="rental-card"></div>
+      <div class="accordion-stack" id="drive-notes"></div>
+    </section>
 
-var OK=[["大交通",[["丁丁 · 12/31 G861","蚌埠南 13:21 → 黄山北 16:11 · 二等座 15车17F"],["小孙 · 12/31 T860","福州 11:30 → 黄山北 13:47 · 二等座 02车17A"]]],
-["住宿",[["绿绕人家民宿(西溪南古村落店)","12/31–1/1 · 入住14:00后,退房12:00前<br>地址:徽州区西溪南村丰南大道161号<br>电话:订单页点「致电酒店」· 12/31 12:00前可免费取消"],["青山逸舍民宿(西递景区店)","1/1–1/2 · 入住14:00后,退房12:00前<br>地址:黟县西递新村28号<br>电话:订单页点「致电酒店」· 1/1 12:00前可免费取消"]]]];
-document.getElementById("ok").innerHTML=OK.map(function(g){return g[1].map(function(i){return'<div class="card"><h3>'+i[0]+'</h3><p>'+i[1]+'</p></div>'}).join("")}).join("");
+    <section class="section prep-section" id="prep" aria-labelledby="prep-title" data-module="todo" hidden>
+      <div class="section-heading">
+        <div>
+          <p class="section-kicker">BEFORE WE GO</p>
+          <h2 id="prep-title">旅行前准备</h2>
+        </div>
+        <span class="soft-label" id="todo-progress">0 / 0</span>
+      </div>
+      <form class="todo-form" id="todo-form">
+        <input id="todo-input" type="text" maxlength="80" placeholder="添加一项准备事项" aria-label="准备事项">
+        <button type="submit">添加</button>
+      </form>
+      <div class="todo-list" id="todo-list"></div>
+    </section>
 
-var D=[
-{c:"var(--d1)",n:1,t:"12月31日 周四",s:"住绿绕人家 · 西溪南",legs:[["黄山北站","黄山北站"],["绿绕人家","绿绕人家民宿 西溪南古村落店"],["西溪南奇妙夜","西溪南奇妙夜"]],r:[
-["13:47","小孙抵达黄山北,自行活动;14:00后可先去绿绕人家入住","绿绕人家民宿 西溪南古村落店"],
-["16:11","丁丁抵达黄山北,出站打车约4km、10分钟到西溪南,与小孙会合","绿绕人家民宿 西溪南古村落店"],
-["17:00","先吃饭:汪记烧饼、外婆的菜、一碗馄饨;逛徽州大字墙咖啡店、余清斋","西溪南古村落"],
-["18:00","奇妙夜岸上观演:打铁花、烟花秀、水幕秀,¥48.4/人,含摆渡车","西溪南奇妙夜","B"],
-["23:59","跨年倒数。演出散场后回民宿,争取1点前睡,明早5:50起"]]},
-{c:"var(--d2)",n:2,t:"1月1日 周五",s:"玉屏上 · 云谷下 · 住青山逸舍 · 西递",legs:[["潜口上车点","潜口民宿 路边凉亭"],["南大门换乘中心","黄山风景区南大门换乘中心"],["玉屏索道站","玉屏索道站"],["云谷索道站","云谷索道站"],["青山逸舍","青山逸舍民宿 西递景区店"]],r:[
-["05:50","起床退房,提前跟老板说好。带身份证、干粮、热水"],
-["06:35","打车到潜口民宿(路边凉亭)上车点,约4.4km","潜口民宿 路边凉亭"],
-["07:11","滴滴巴士到南门换乘中心,约50分钟,¥17.43/人。错过只剩08:31班,全天都会推迟","黄山风景区南大门换乘中心","B"],
-["08:00","到南大门,行李寄存在大门对面的黄山厘米店,¥10/天"],
-["08:20","南大门门票(玉屏索道方向)选08:00–09:00时段,¥150/人。换乘巴士约25分钟到玉屏,¥19/人","玉屏索道站","B"],
-["09:00","玉屏索道上山 ¥75/人,约15分钟,现场买"],
-["09:30","迎客松 → 莲花栈道 → 天海 → 光明顶,午饭吃自带干粮"],
-["11:30","光明顶 → 飞来石、排云亭 → 北海"],
-["13:00","北海 → 梦笔生花 → 始信峰,慢走到云谷索道上站"],
-["16:00","抵达云谷索道上站,索道 ¥65/人,现场买。务必在16:40前赶到","云谷索道站"],
-["16:30","下山后坐换乘巴士回南大门,取行李"],
-["17:30","回西递:先打车,约1小时。打不到就坐南大门到宏村的大巴(1小时多,¥20/人),再打车到西递","青山逸舍民宿 西递景区店"],
-["19:00","入住青山逸舍,西递晚饭"]]},
-{c:"var(--d3)",n:3,t:"1月2日 周六",s:"西递 · 返程",legs:[["卢村观景台","卢村观景台"],["西递景区","西递景区"],["西递景区客运站","西递景区客运站"],["黄山北站","黄山北站"]],r:[
-["06:30","选做:起得来就去卢村观景台看晨雾,车程约30分钟,出发前用高德确认","卢村观景台"],
-["09:30","西递古村慢逛","西递景区"],
-["12:00","退房,行李寄存在民宿,午饭在西递"],
-["15:30","取行李,去西递景区客运站","西递景区客运站"],
-["15:55","西递景区 → 黄山北巴士,¥23/人,在「黟出行」小程序买,班次以购票页为准","西递景区客运站","B"],
-["17:52","丁丁 G602 黄山北 → 蚌埠南 20:05","黄山北站","B"],
-["18:02","小孙 G1273 黄山北 → 福州 20:29","黄山北站","B"]]}];
-document.getElementById("days").innerHTML=D.map(function(d,i){
-return'<details style="--c:'+d.c+'"'+(i==0?' open':'')+'><summary><span><b>'+d.t+'</b><br><em>'+d.s+'</em></span><em>展开</em></summary><div class="body">'+
-'<div class="map">'+map(d.n)+'</div><div class="legs">'+d.legs.map(function(l,j){return'<a class="'+(j?'':'first')+'" href="'+A(l[1])+'">'+(j?'':'开始导航 ')+l[0]+'</a>'}).join("")+'</div><p class="note">全天路线按顺序依次点开,每段由高德接管导航。</p>'+
-d.r.map(function(r){return'<div class="row"><div class="t">'+r[0]+'</div><div class="x">'+r[1]+(r[3]?'<span class="tag">需提前订</span>':'')+(r[2]?'<a class="go" href="'+A(r[2])+'">导航</a>':'')+'</div></div>'}).join("")+'</div></details>'}).join("");
+    <footer class="footer">
+      <p id="footer-mark"></p>
+      <a href="#top">回到顶部 ↑</a>
+    </footer>
+  </main>
 
-var TODO=["<b>今天(12/19)10:00</b>抢1/2返程票:丁丁 G602 黄山北17:52 → 蚌埠南20:05(¥210起),小孙 G1273 黄山北18:02 → 福州20:29(¥230.5起)。元旦假期很容易售罄",
-"买黄山南大门冬游门票 ¥150/人 × 2,玉屏索道方向,选1/1 08:00–09:00时段,实名,带身份证",
-"买1/1 07:11滴滴巴士(潜口民宿路边凉亭 → 南门换乘中心)× 2,约¥17.43/人",
-"买西溪南奇妙夜岸上观演票 ¥48.4/人 × 2(抖音搜「西溪南奇妙夜」)",
-"问绿绕人家老板:是否赠送奇妙夜门票;并说好1/1清晨6点前退房",
-"买1/2西递景区 → 黄山北巴士 ¥23/人 × 2(「黟出行」小程序,选1/2班次)",
-"黄山北到西溪南、潜口民宿的打车,出发前先用高德预约"];
-var TIPS=["元旦假期为1月1日至3日,黄山门票实名限时段,索道和换乘车排队时间可能很长",
-"冬季山顶常在零下,带防风手套、帽子、防滑鞋或冰爪;山上饭贵,带干粮和热水",
-"山里天黑得早,云谷索道一定要在16:40前到站,宁可少逛一个景点",
-"1/1凌晨要赶07:11班车,跨年夜别熬太晚。如果睡眠不足,宁可放弃卢村晨雾",
-"1/1傍晚回西递要打车,元旦晚高峰可能打不到,备用方案是南大门–宏村大巴再转车",
-"行李在南大门寄存,取行李时间不要压到17:30之后",
-"1/2离开西递前确认巴士班次,到黄山北要在发车前40分钟左右进站"];
-function li(a){return a.map(function(x){return"<li>"+x+"</li>"}).join("")}
-document.getElementById("todo").innerHTML=li(TODO);document.getElementById("tips").innerHTML=li(TIPS);
+  <main class="ledger-view" id="ledger-view" data-site-view="ledger" data-module="ledger" hidden>
+    <div id="ledger-root"></div>
+  </main>
 
-var bj=new Intl.DateTimeFormat("zh-CN",{timeZone:"Asia/Shanghai",month:"numeric",day:"numeric",hour:"2-digit",minute:"2-digit",hour12:false});
-function tick(){
-var now=Date.now(),e=null;
-for(var i=0;i<EV.length;i++){var t=new Date(EV[i][1]).getTime();if(t>now){e=[EV[i][0],t];break}}
-var $=function(i){return document.getElementById(i)};
-if(!e){$("nx").textContent="旅途结束,平安到家";$("nt").textContent="";["d","h","m","s"].forEach(function(k){$(k).textContent="0"});return}
-var df=Math.floor((e[1]-now)/1000);
-$("nx").textContent=e[0];$("nt").textContent=bj.format(new Date(e[1]))+" 北京时间";
-$("d").textContent=Math.floor(df/86400);$("h").textContent=Math.floor(df%86400/3600);$("m").textContent=Math.floor(df%3600/60);$("s").textContent=df%60}
-tick();setInterval(tick,1000);
-if("serviceWorker" in navigator)navigator.serviceWorker.register("/sw.js").catch(function(){});
-</script>
+  <dialog class="map-dialog" id="map-dialog">
+    <button type="button" class="dialog-close" id="map-close" aria-label="关闭路线图">关闭</button>
+    <div id="map-dialog-content"></div>
+  </dialog>
+
+  <dialog class="ticket-dialog" id="ticket-dialog" aria-labelledby="ticket-dialog-title">
+    <header>
+      <div>
+        <span>门票与预订</span>
+        <h2 id="ticket-dialog-title">门票详情</h2>
+      </div>
+      <button type="button" id="ticket-dialog-close" aria-label="关闭门票详情">关闭</button>
+    </header>
+    <div class="ticket-dialog__body" id="ticket-dialog-body"></div>
+  </dialog>
+
+  <div class="place-map-overlay" id="place-map" hidden>
+    <section class="place-map-sheet" role="dialog" aria-modal="true" aria-labelledby="place-map-title">
+      <header><h2 id="place-map-title">地点地图</h2><button id="place-map-close" type="button" aria-label="关闭地点地图">关闭</button></header>
+      <iframe id="place-map-frame" title="地点地图" src="about:blank" sandbox="allow-scripts allow-same-origin allow-forms" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
+      <footer><p>地图需要能够访问 Google 的网络。若一直空白，请在系统浏览器中打开。</p><a id="place-map-external" target="_blank" rel="noopener noreferrer">用 Google Maps 打开 ↗</a></footer>
+    </section>
+  </div>
+
+  <div class="loading-error" id="loading-error" hidden>
+    <strong>行程暂时无法载入</strong>
+    <span>请确认 trip-data.json 已通过生成校验，并与网页位于同一目录。</span>
+  </div>
 </body>
-
+</html>

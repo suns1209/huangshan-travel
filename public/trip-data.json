@@ -1,0 +1,1328 @@
+{
+  "$schema": "./schemas/trip-data.schema.json",
+  "schemaVersion": "2.0-lite",
+  "config": {
+    "schemaVersion": "1.0.0",
+    "modules": {
+      "flights": false,
+      "overview": true,
+      "itinerary": true,
+      "todo": true,
+      "driving": false,
+      "ledger": false
+    },
+    "language": "zh-CN",
+    "persistence": {
+      "mode": "local"
+    }
+  },
+  "metadata": {
+    "tripId": "huangshan-newyear-2027",
+    "title": "黄山三日 · 丁丁与小孙",
+    "language": "zh-CN",
+    "assets": {
+      "routeMaps": [
+        "assets/maps/templates/template-06-upland-basin.webp"
+      ]
+    }
+  },
+  "trip": {
+    "status": "draft",
+    "startDate": "2026-12-31",
+    "endDate": "2027-01-02",
+    "dayCount": 3,
+    "nightCountAway": 2,
+    "countries": [
+      {
+        "code": "CN",
+        "name": "China",
+        "nameZh": "中国"
+      }
+    ],
+    "primaryDestinationCountries": [
+      "CN"
+    ],
+    "citiesAndAreas": [
+      "黄山",
+      "西溪南",
+      "西递"
+    ],
+    "routeSummary": "黄山北 → 西溪南 → 黄山(玉屏上云谷下) → 西递 → 黄山北",
+    "groupSize": 2,
+    "primaryDestinationName": "黄山"
+  },
+  "flightJourneys": [],
+  "flights": [],
+  "accommodations": [
+    {
+      "id": "stay-lvrao",
+      "name": "绿绕人家民宿(西溪南古村落店)",
+      "checkIn": "2026-12-31",
+      "checkOut": "2027-01-01",
+      "address": "徽州区西溪南村丰南大道161号",
+      "phone": "15255998515"
+    },
+    {
+      "id": "stay-qingshan",
+      "name": "青山逸舍民宿(西递景区店)",
+      "checkIn": "2027-01-01",
+      "checkOut": "2027-01-02",
+      "address": "黟县西递新村28号",
+      "phone": "13855962967"
+    }
+  ],
+  "groundTransport": {
+    "rentalCar": null,
+    "rentalChecklist": [],
+    "drivingNotes": [],
+    "drivingReferenceLinks": [],
+    "plannedRoadLegs": [],
+    "publicTransitAndRail": []
+  },
+  "days": [
+    {
+      "id": "day-1",
+      "day": 1,
+      "date": "2026-12-31",
+      "title": "跨年夜 · 西溪南",
+      "locations": [
+        "黄山北站",
+        "西溪南"
+      ],
+      "schedule": [
+        {
+          "id": "d1a",
+          "time": "13:47",
+          "type": "transfer",
+          "text": "小孙抵达黄山北(T860,二等座 02车17A),自行活动,可先去民宿放行李",
+          "placeIds": [
+            "bns",
+            "lvrao"
+          ]
+        },
+        {
+          "id": "d1b",
+          "time": "14:00",
+          "type": "check-in",
+          "text": "绿绕人家民宿(西溪南古村落店)14:00后入住。地址:徽州区西溪南村丰南大道161号,电话:15255998515",
+          "placeId": "lvrao"
+        },
+        {
+          "id": "d1c",
+          "time": "16:11",
+          "type": "transfer",
+          "text": "丁丁抵达黄山北(G861,二等座 15车17F),出站打车约4km、10分钟到西溪南,与小孙会合",
+          "placeIds": [
+            "bns",
+            "lvrao"
+          ]
+        },
+        {
+          "id": "d1d",
+          "time": "17:00",
+          "type": "restaurant",
+          "text": "晚饭:汪记烧饼、外婆的菜、一碗馄饨;可逛徽州大字墙咖啡店、余清斋"
+        },
+        {
+          "id": "d1e",
+          "time": "18:00",
+          "type": "attraction",
+          "text": "西溪南奇妙夜岸上观演:打铁花、烟花秀、水幕秀,¥48.4/人,含摆渡车",
+          "placeId": "night",
+          "ticketIds": [
+            "t-night"
+          ]
+        },
+        {
+          "id": "d1f",
+          "time": "23:59",
+          "type": "note",
+          "text": "跨年倒数。散场后回民宿,争取1点前睡,明早5:50起"
+        }
+      ]
+    },
+    {
+      "id": "day-2",
+      "day": 2,
+      "date": "2027-01-01",
+      "title": "黄山一日 · 玉屏上云谷下",
+      "locations": [
+        "潜口",
+        "南大门",
+        "玉屏",
+        "光明顶",
+        "北海",
+        "云谷",
+        "西递"
+      ],
+      "schedule": [
+        {
+          "id": "d2a",
+          "time": "05:50",
+          "type": "check-out",
+          "text": "起床退房,提前跟老板说好,6点前离店。带身份证、干粮、热水",
+          "placeId": "lvrao"
+        },
+        {
+          "id": "d2b",
+          "time": "06:35",
+          "type": "transfer",
+          "text": "打车到潜口民宿(路边凉亭)上车点,约4.4km",
+          "placeId": "qk"
+        },
+        {
+          "id": "d2c",
+          "time": "07:11",
+          "type": "transfer",
+          "text": "滴滴巴士到南门换乘中心,约50分钟,¥17.43/人。错过只剩08:31班,全天都要推迟",
+          "placeIds": [
+            "qk",
+            "nd"
+          ],
+          "ticketIds": [
+            "t-bus0711"
+          ]
+        },
+        {
+          "id": "d2d",
+          "time": "08:00",
+          "type": "note",
+          "text": "到南大门,行李寄存在大门对面的黄山厘米店,¥10/天",
+          "placeId": "nd"
+        },
+        {
+          "id": "d2e",
+          "time": "08:20",
+          "type": "transfer",
+          "text": "换乘巴士(玉屏方向)约25分钟到玉屏索道站,¥19/人,现场买。南大门门票选08:00–09:00时段",
+          "placeIds": [
+            "nd",
+            "yp"
+          ],
+          "ticketIds": [
+            "t-gate",
+            "t-bus19"
+          ]
+        },
+        {
+          "id": "d2f",
+          "time": "09:00",
+          "type": "attraction",
+          "text": "玉屏索道上山,约15分钟,¥75/人,现场买",
+          "placeId": "yp",
+          "ticketIds": [
+            "t-yuping"
+          ]
+        },
+        {
+          "id": "d2g",
+          "time": "09:30",
+          "type": "hike",
+          "text": "迎客松 → 莲花栈道 → 天海 → 光明顶,午饭吃自带干粮",
+          "placeId": "gmd"
+        },
+        {
+          "id": "d2h",
+          "time": "11:30",
+          "type": "hike",
+          "text": "光明顶 → 飞来石、排云亭 → 北海",
+          "placeId": "bh"
+        },
+        {
+          "id": "d2i",
+          "time": "13:00",
+          "type": "hike",
+          "text": "北海 → 梦笔生花 → 始信峰,慢走到云谷索道上站",
+          "placeId": "yg"
+        },
+        {
+          "id": "d2j",
+          "time": "16:00",
+          "type": "attraction",
+          "text": "抵达云谷索道上站,索道¥65/人,现场买。务必在16:40前赶到",
+          "placeId": "yg",
+          "ticketIds": [
+            "t-yungu"
+          ]
+        },
+        {
+          "id": "d2k",
+          "time": "16:30",
+          "type": "transfer",
+          "text": "下山后坐换乘巴士回南大门,取行李",
+          "placeId": "nd"
+        },
+        {
+          "id": "d2l",
+          "time": "17:30",
+          "type": "transfer",
+          "text": "回西递:先打车,约1小时。打不到就坐南大门到宏村的大巴(1小时多,¥20/人),再打车到西递",
+          "placeIds": [
+            "nd",
+            "xd"
+          ]
+        },
+        {
+          "id": "d2m",
+          "time": "19:00",
+          "type": "check-in",
+          "text": "青山逸舍民宿(西递景区店)入住。地址:黟县西递新村28号,电话:13855962967。晚饭在西递",
+          "placeId": "xd"
+        }
+      ]
+    },
+    {
+      "id": "day-3",
+      "day": 3,
+      "date": "2027-01-02",
+      "title": "西递 · 返程",
+      "locations": [
+        "卢村",
+        "西递",
+        "黄山北站"
+      ],
+      "schedule": [
+        {
+          "id": "d3a",
+          "time": "06:30",
+          "type": "attraction",
+          "text": "选做:起得来就去卢村观景台看晨雾,车程约30分钟,出发前用高德确认",
+          "placeId": "lc"
+        },
+        {
+          "id": "d3b",
+          "time": "09:30",
+          "type": "attraction",
+          "text": "西递古村慢逛",
+          "placeId": "xd"
+        },
+        {
+          "id": "d3c",
+          "time": "12:00",
+          "type": "check-out",
+          "text": "退房,行李寄存在民宿,午饭在西递",
+          "placeId": "xd"
+        },
+        {
+          "id": "d3d",
+          "time": "15:30",
+          "type": "transfer",
+          "text": "取行李去黄山北:打车,或西递景区客运站15:55班巴士(¥23/人,「黟出行」小程序)",
+          "placeIds": [
+            "xd",
+            "bns"
+          ],
+          "ticketIds": [
+            "t-xdbus"
+          ]
+        },
+        {
+          "id": "d3e",
+          "time": "17:52",
+          "type": "transfer",
+          "text": "丁丁 G602 黄山北 → 蚌埠南 20:05(座位待补充)",
+          "placeId": "bns",
+          "ticketIds": [
+            "t-g602"
+          ]
+        },
+        {
+          "id": "d3f",
+          "time": "18:02",
+          "type": "transfer",
+          "text": "小孙 G1273 黄山北 → 福州 20:29(座位待补充)",
+          "placeId": "bns",
+          "ticketIds": [
+            "t-g1273"
+          ]
+        }
+      ]
+    }
+  ],
+  "places": [
+    {
+      "id": "bns",
+      "name": "黄山北站",
+      "nameZh": "黄山北站",
+      "cityOrArea": "黄山市徽州区",
+      "navigation": {
+        "query": "黄山北站",
+        "url": "https://uri.amap.com/search?keyword=%E9%BB%84%E5%B1%B1%E5%8C%97%E7%AB%99&callnative=1"
+      }
+    },
+    {
+      "id": "lvrao",
+      "name": "绿绕人家民宿(西溪南古村落店)",
+      "nameZh": "绿绕人家民宿(西溪南古村落店)",
+      "cityOrArea": "黄山市徽州区",
+      "address": "徽州区西溪南村丰南大道161号",
+      "navigation": {
+        "query": "绿绕人家民宿 西溪南古村落店",
+        "url": "https://uri.amap.com/search?keyword=%E7%BB%BF%E7%BB%95%E4%BA%BA%E5%AE%B6%E6%B0%91%E5%AE%BF%20%E8%A5%BF%E6%BA%AA%E5%8D%97%E5%8F%A4%E6%9D%91%E8%90%BD%E5%BA%97&callnative=1"
+      }
+    },
+    {
+      "id": "night",
+      "name": "西溪南奇妙夜",
+      "nameZh": "西溪南奇妙夜",
+      "cityOrArea": "黄山市徽州区",
+      "address": "徽州区西溪南镇石桥村888号",
+      "navigation": {
+        "query": "西溪南奇妙夜",
+        "url": "https://uri.amap.com/search?keyword=%E8%A5%BF%E6%BA%AA%E5%8D%97%E5%A5%87%E5%A6%99%E5%A4%9C&callnative=1"
+      }
+    },
+    {
+      "id": "qk",
+      "name": "潜口民宿(路边凉亭)上车点",
+      "nameZh": "潜口民宿(路边凉亭)上车点",
+      "cityOrArea": "黄山市徽州区",
+      "navigation": {
+        "query": "潜口民宿 路边凉亭",
+        "url": "https://uri.amap.com/search?keyword=%E6%BD%9C%E5%8F%A3%E6%B0%91%E5%AE%BF%20%E8%B7%AF%E8%BE%B9%E5%87%89%E4%BA%AD&callnative=1"
+      }
+    },
+    {
+      "id": "nd",
+      "name": "黄山南大门换乘中心",
+      "nameZh": "黄山南大门换乘中心",
+      "cityOrArea": "黄山市黄山区汤口",
+      "navigation": {
+        "query": "黄山风景区南大门换乘中心",
+        "url": "https://uri.amap.com/search?keyword=%E9%BB%84%E5%B1%B1%E9%A3%8E%E6%99%AF%E5%8C%BA%E5%8D%97%E5%A4%A7%E9%97%A8%E6%8D%A2%E4%B9%98%E4%B8%AD%E5%BF%83&callnative=1"
+      }
+    },
+    {
+      "id": "yp",
+      "name": "玉屏索道站",
+      "nameZh": "玉屏索道站",
+      "cityOrArea": "黄山风景区",
+      "navigation": {
+        "query": "玉屏索道站",
+        "url": "https://uri.amap.com/search?keyword=%E7%8E%89%E5%B1%8F%E7%B4%A2%E9%81%93%E7%AB%99&callnative=1"
+      }
+    },
+    {
+      "id": "gmd",
+      "name": "光明顶",
+      "nameZh": "光明顶",
+      "cityOrArea": "黄山风景区",
+      "navigation": {
+        "query": "黄山光明顶",
+        "url": "https://uri.amap.com/search?keyword=%E9%BB%84%E5%B1%B1%E5%85%89%E6%98%8E%E9%A1%B6&callnative=1"
+      }
+    },
+    {
+      "id": "bh",
+      "name": "北海",
+      "nameZh": "北海",
+      "cityOrArea": "黄山风景区",
+      "navigation": {
+        "query": "黄山北海宾馆",
+        "url": "https://uri.amap.com/search?keyword=%E9%BB%84%E5%B1%B1%E5%8C%97%E6%B5%B7%E5%AE%BE%E9%A6%86&callnative=1"
+      }
+    },
+    {
+      "id": "yg",
+      "name": "云谷索道站",
+      "nameZh": "云谷索道站",
+      "cityOrArea": "黄山风景区",
+      "navigation": {
+        "query": "云谷索道站",
+        "url": "https://uri.amap.com/search?keyword=%E4%BA%91%E8%B0%B7%E7%B4%A2%E9%81%93%E7%AB%99&callnative=1"
+      }
+    },
+    {
+      "id": "xd",
+      "name": "青山逸舍民宿(西递景区店)",
+      "nameZh": "青山逸舍民宿(西递景区店)",
+      "cityOrArea": "黄山市黟县",
+      "address": "黟县西递新村28号",
+      "navigation": {
+        "query": "青山逸舍民宿 西递景区店",
+        "url": "https://uri.amap.com/search?keyword=%E9%9D%92%E5%B1%B1%E9%80%B8%E8%88%8D%E6%B0%91%E5%AE%BF%20%E8%A5%BF%E9%80%92%E6%99%AF%E5%8C%BA%E5%BA%97&callnative=1"
+      }
+    },
+    {
+      "id": "lc",
+      "name": "卢村观景台",
+      "nameZh": "卢村观景台",
+      "cityOrArea": "黄山市黟县",
+      "navigation": {
+        "query": "卢村观景台",
+        "url": "https://uri.amap.com/search?keyword=%E5%8D%A2%E6%9D%91%E8%A7%82%E6%99%AF%E5%8F%B0&callnative=1"
+      }
+    }
+  ],
+  "restaurants": [],
+  "bookingsAndTickets": [],
+  "ticketPlanning": {
+    "statusStorage": "local",
+    "statusStorageNote": "门票状态默认只保存在当前浏览器。",
+    "items": [
+      {
+        "id": "t-night",
+        "dayId": "day-1",
+        "day": 1,
+        "name": "西溪南奇妙夜岸上观演票",
+        "requirement": "advance-required",
+        "guidance": [
+          "¥48.4/人",
+          "抖音搜「西溪南奇妙夜」",
+          "含西溪南古村落摆渡车"
+        ],
+        "placeIds": [
+          "night"
+        ]
+      },
+      {
+        "id": "t-bus0711",
+        "dayId": "day-2",
+        "day": 2,
+        "name": "07:11 滴滴巴士",
+        "requirement": "advance-required",
+        "guidance": [
+          "潜口民宿(路边凉亭) → 南门换乘中心",
+          "约¥17.43/人"
+        ],
+        "placeIds": [
+          "qk",
+          "nd"
+        ]
+      },
+      {
+        "id": "t-gate",
+        "dayId": "day-2",
+        "day": 2,
+        "name": "黄山南大门冬游门票(玉屏索道方向)",
+        "requirement": "advance-required",
+        "guidance": [
+          "¥150/人,实名",
+          "选1/1 08:00–09:00时段",
+          "带身份证"
+        ],
+        "placeIds": [
+          "nd"
+        ]
+      },
+      {
+        "id": "t-bus19",
+        "dayId": "day-2",
+        "day": 2,
+        "name": "景区换乘巴士(玉屏方向)",
+        "requirement": "on-site",
+        "guidance": [
+          "¥19/人,现场买"
+        ]
+      },
+      {
+        "id": "t-yuping",
+        "dayId": "day-2",
+        "day": 2,
+        "name": "玉屏索道上行",
+        "requirement": "on-site",
+        "guidance": [
+          "¥75/人,现场买"
+        ],
+        "placeIds": [
+          "yp"
+        ]
+      },
+      {
+        "id": "t-yungu",
+        "dayId": "day-2",
+        "day": 2,
+        "name": "云谷索道下行",
+        "requirement": "on-site",
+        "guidance": [
+          "¥65/人,现场买",
+          "务必在16:40前到站"
+        ],
+        "placeIds": [
+          "yg"
+        ]
+      },
+      {
+        "id": "t-xdbus",
+        "dayId": "day-3",
+        "day": 3,
+        "name": "西递景区 → 黄山北巴士",
+        "requirement": "needs-confirmation",
+        "guidance": [
+          "15:55班,¥23/人",
+          "也可以打车"
+        ]
+      },
+      {
+        "id": "t-g602",
+        "dayId": "day-3",
+        "day": 3,
+        "name": "丁丁 G602 黄山北 17:52 → 蚌埠南 20:05",
+        "requirement": "advance-required",
+        "guidance": [
+          "¥210起,二等座",
+          "12月19日10:00起售,元旦假期易售罄"
+        ]
+      },
+      {
+        "id": "t-g1273",
+        "dayId": "day-3",
+        "day": 3,
+        "name": "小孙 G1273 黄山北 18:02 → 福州 20:29",
+        "requirement": "advance-required",
+        "guidance": [
+          "¥230.5起,二等座",
+          "12月19日10:00起售,元旦假期易售罄"
+        ]
+      }
+    ]
+  },
+  "preTrip": {
+    "packingItems": [
+      {
+        "id": "todo-1",
+        "text": "买返程高铁票:丁丁 G602(17:52)、小孙 G1273(18:02),12月19日10:00起售",
+        "completed": false
+      },
+      {
+        "id": "todo-2",
+        "text": "买黄山南大门冬游门票2张,¥150/人,玉屏索道方向,选1/1 08:00–09:00时段",
+        "completed": false
+      },
+      {
+        "id": "todo-3",
+        "text": "买1/1 07:11滴滴巴士(潜口民宿路边凉亭 → 南门换乘中心)2张",
+        "completed": false
+      },
+      {
+        "id": "todo-4",
+        "text": "买西溪南奇妙夜岸上观演票2张,¥48.4/人",
+        "completed": false
+      },
+      {
+        "id": "todo-5",
+        "text": "问绿绕人家老板是否赠送奇妙夜门票,并说好1/1清晨6点前退房",
+        "completed": false
+      },
+      {
+        "id": "todo-6",
+        "text": "1/2西递 → 黄山北:打车或坐15:55巴士(¥23/人),选好一种",
+        "completed": false
+      },
+      {
+        "id": "todo-7",
+        "text": "黄山爬山装备:速干衣",
+        "completed": false
+      },
+      {
+        "id": "todo-8",
+        "text": "黄山爬山装备:口罩",
+        "completed": false
+      },
+      {
+        "id": "todo-9",
+        "text": "黄山爬山装备:拐杖",
+        "completed": false
+      },
+      {
+        "id": "todo-10",
+        "text": "黄山爬山装备:干粮",
+        "completed": false
+      }
+    ],
+    "preparationsExplicitlyMentioned": [],
+    "missingNote": ""
+  },
+  "mapLinks": {
+    "providedGoogleMapsLinks": [],
+    "note": "",
+    "cityLevelNavigationDisabled": false,
+    "navigationPolicy": {
+      "noNavigationTypes": [
+        "flight",
+        "note",
+        "rest"
+      ],
+      "selfNavigationTypes": [
+        "drive",
+        "return",
+        "transfer",
+        "check-in",
+        "check-out",
+        "restaurant",
+        "attraction",
+        "walk",
+        "hike"
+      ]
+    },
+    "navigationPlaces": []
+  },
+  "issuesAndUncertainties": [],
+  "map": {
+    "schemaVersion": "1.0-lite",
+    "mapMode": "template-auto",
+    "templateId": "auto",
+    "disclaimer": "本图仅表达地点的相对方位与路线顺序，不代表真实比例或精确地理边界。",
+    "places": [
+      {
+        "id": "bns",
+        "name": "黄山北站",
+        "geo": {
+          "lat": 29.88,
+          "lng": 118.29
+        }
+      },
+      {
+        "id": "lvrao",
+        "name": "绿绕人家",
+        "geo": {
+          "lat": 29.9,
+          "lng": 118.22
+        }
+      },
+      {
+        "id": "night",
+        "name": "奇妙夜",
+        "geo": {
+          "lat": 29.905,
+          "lng": 118.225
+        }
+      },
+      {
+        "id": "qk",
+        "name": "潜口上车点",
+        "geo": {
+          "lat": 29.94,
+          "lng": 118.2
+        }
+      },
+      {
+        "id": "nd",
+        "name": "南大门",
+        "geo": {
+          "lat": 30.09,
+          "lng": 118.17
+        }
+      },
+      {
+        "id": "yp",
+        "name": "玉屏索道",
+        "geo": {
+          "lat": 30.13,
+          "lng": 118.16
+        }
+      },
+      {
+        "id": "gmd",
+        "name": "光明顶",
+        "geo": {
+          "lat": 30.14,
+          "lng": 118.17
+        }
+      },
+      {
+        "id": "bh",
+        "name": "北海",
+        "geo": {
+          "lat": 30.15,
+          "lng": 118.18
+        }
+      },
+      {
+        "id": "yg",
+        "name": "云谷索道",
+        "geo": {
+          "lat": 30.12,
+          "lng": 118.19
+        }
+      },
+      {
+        "id": "xd",
+        "name": "西递",
+        "geo": {
+          "lat": 29.9,
+          "lng": 117.99
+        }
+      },
+      {
+        "id": "lc",
+        "name": "卢村",
+        "geo": {
+          "lat": 29.99,
+          "lng": 117.95
+        }
+      }
+    ],
+    "routes": [
+      {
+        "day": 1,
+        "placeIds": [
+          "bns",
+          "lvrao"
+        ]
+      },
+      {
+        "day": 2,
+        "placeIds": [
+          "lvrao",
+          "qk",
+          "nd",
+          "yp",
+          "gmd",
+          "bh",
+          "yg",
+          "xd"
+        ]
+      },
+      {
+        "day": 3,
+        "placeIds": [
+          "lc",
+          "xd",
+          "bns"
+        ]
+      }
+    ],
+    "dailyRoutes": [
+      {
+        "day": 1,
+        "placeIds": [
+          "bns",
+          "lvrao"
+        ]
+      },
+      {
+        "day": 2,
+        "placeIds": [
+          "lvrao",
+          "qk",
+          "nd",
+          "yp",
+          "gmd",
+          "bh",
+          "yg",
+          "xd"
+        ]
+      },
+      {
+        "day": 3,
+        "placeIds": [
+          "lc",
+          "xd",
+          "bns"
+        ]
+      }
+    ],
+    "region": {
+      "id": "huangshan",
+      "label": "黄山",
+      "countryCodes": [
+        "CN"
+      ]
+    }
+  },
+  "routeMap": {
+    "defaultRegionId": "huangshan",
+    "regions": [
+      {
+        "id": "huangshan",
+        "label": "黄山",
+        "scope": "template-schematic",
+        "mapMode": "frozen-template",
+        "templateId": "upland-basin",
+        "mapModeReason": "dense-place-cluster",
+        "mapModeMetrics": {
+          "placeCount": 11,
+          "geoPlaceCount": 11,
+          "widthKm": 32.68,
+          "heightKm": 29.97,
+          "spanKm": 34.97,
+          "averageNearestKm": 4.14,
+          "components": 1,
+          "largestLegKm": 31.13,
+          "jumpRatio": 4.38
+        },
+        "days": [
+          1,
+          2,
+          3
+        ],
+        "canvas": {
+          "width": 1448,
+          "height": 1086
+        },
+        "projection": {
+          "type": "relative-schematic",
+          "bounds": null
+        },
+        "baseImage": "assets/maps/templates/template-06-upland-basin.webp",
+        "title": "黄山 · 旅行路线",
+        "ariaLabel": "黄山模板化旅行路线示意图，共3天",
+        "disclaimer": "本图仅表达地点的相对方位与路线顺序，不代表真实比例或精确地理边界。",
+        "heading": {
+          "text": "黄山",
+          "x": 33,
+          "y": 105,
+          "size": 40
+        },
+        "legend": {
+          "x": 35,
+          "y": 168,
+          "gap": 43
+        },
+        "annotations": [],
+        "routes": [
+          {
+            "day": 1,
+            "color": "#397dc1",
+            "placeIds": [
+              "bns",
+              "lvrao"
+            ],
+            "paths": [
+              "M1179.74 822.4 C1121.9 833.3 1065.7 827.6 1014.48 805.74"
+            ],
+            "overviewPaths": [
+              "M1179.74 822.4 C1121.9 833.3 1065.7 827.6 1014.48 805.74"
+            ]
+          },
+          {
+            "day": 2,
+            "color": "#e77e22",
+            "placeIds": [
+              "lvrao",
+              "qk",
+              "nd",
+              "yp",
+              "gmd",
+              "bh",
+              "yg",
+              "xd"
+            ],
+            "paths": [
+              "M1014.48 805.74 C1022.1 763.7 1017.8 723.0 1001.69 685.91 C949.7 587.7 926.9 483.2 934.89 378.38 C934.5 342.6 924.4 309.9 905.33 281.95 C934.1 246.1 970.3 220.9 1011.72 207.75 C982.7 190.4 951.3 182.4 919.35 184 C959.8 217.2 988.0 258.7 1002.42 306.04 C842.1 446.8 704.5 607.2 597.85 777.6"
+            ],
+            "overviewPaths": [
+              "M1014.48 805.74 C1022.1 763.7 1017.8 723.0 1001.69 685.91 C949.7 587.7 926.9 483.2 934.89 378.38 C934.5 342.6 924.4 309.9 905.33 281.95 C934.1 246.1 970.3 220.9 1011.72 207.75 C982.7 190.4 951.3 182.4 919.35 184 C959.8 217.2 988.0 258.7 1002.42 306.04 C842.1 446.8 704.5 607.2 597.85 777.6"
+            ]
+          },
+          {
+            "day": 3,
+            "color": "#618344",
+            "placeIds": [
+              "lc",
+              "xd",
+              "bns"
+            ],
+            "paths": [
+              "M520.26 576 C566.8 636.8 593.2 705.3 597.85 777.6 C793.4 822.7 991.2 838.0 1179.74 822.4"
+            ],
+            "overviewPaths": [
+              "M520.26 576 C566.8 636.8 593.2 705.3 597.85 777.6 C793.4 822.7 991.2 838.0 1179.74 822.4"
+            ]
+          }
+        ],
+        "places": [
+          {
+            "id": "bns",
+            "x": 1179.74,
+            "y": 822.4,
+            "color": "#397dc1",
+            "tx": 1211.74,
+            "ty": 790.4,
+            "size": 24,
+            "anchor": "start",
+            "lines": [
+              "黄山北站"
+            ],
+            "query": "黄山北站 黄山",
+            "geo": {
+              "lat": 29.88,
+              "lng": 118.29
+            },
+            "days": [
+              1,
+              3
+            ]
+          },
+          {
+            "id": "lvrao",
+            "x": 1014.48,
+            "y": 805.74,
+            "color": "#397dc1",
+            "tx": 982.48,
+            "ty": 773.74,
+            "size": 24,
+            "anchor": "end",
+            "lines": [
+              "绿绕人家"
+            ],
+            "query": "绿绕人家 黄山",
+            "geo": {
+              "lat": 29.9,
+              "lng": 118.22
+            },
+            "days": [
+              1,
+              2
+            ]
+          },
+          {
+            "id": "night",
+            "x": 1086.63,
+            "y": 740.35,
+            "color": "#397dc1",
+            "tx": 1164.63,
+            "ty": 678.35,
+            "size": 24,
+            "anchor": "start",
+            "lines": [
+              "奇妙夜"
+            ],
+            "query": "奇妙夜 黄山",
+            "geo": {
+              "lat": 29.905,
+              "lng": 118.225
+            },
+            "days": []
+          },
+          {
+            "id": "qk",
+            "x": 1001.69,
+            "y": 685.91,
+            "color": "#e77e22",
+            "tx": 923.69,
+            "ty": 623.91,
+            "size": 24,
+            "anchor": "end",
+            "lines": [
+              "潜口上车点"
+            ],
+            "query": "潜口上车点 黄山",
+            "geo": {
+              "lat": 29.94,
+              "lng": 118.2
+            },
+            "days": [
+              2
+            ]
+          },
+          {
+            "id": "nd",
+            "x": 934.89,
+            "y": 378.38,
+            "color": "#e77e22",
+            "tx": 1072.89,
+            "ty": 290.38,
+            "size": 24,
+            "anchor": "start",
+            "lines": [
+              "南大门"
+            ],
+            "query": "南大门 黄山",
+            "geo": {
+              "lat": 30.09,
+              "lng": 118.17
+            },
+            "days": [
+              2
+            ]
+          },
+          {
+            "id": "yp",
+            "x": 905.33,
+            "y": 281.95,
+            "color": "#e77e22",
+            "tx": 1043.33,
+            "ty": 383.95,
+            "size": 24,
+            "anchor": "start",
+            "lines": [
+              "玉屏索道"
+            ],
+            "query": "玉屏索道 黄山",
+            "geo": {
+              "lat": 30.13,
+              "lng": 118.16
+            },
+            "days": [
+              2
+            ]
+          },
+          {
+            "id": "gmd",
+            "x": 1011.72,
+            "y": 207.75,
+            "color": "#e77e22",
+            "tx": 1043.72,
+            "ty": 175.75,
+            "size": 24,
+            "anchor": "start",
+            "lines": [
+              "光明顶"
+            ],
+            "query": "光明顶 黄山",
+            "geo": {
+              "lat": 30.14,
+              "lng": 118.17
+            },
+            "days": [
+              2
+            ]
+          },
+          {
+            "id": "bh",
+            "x": 919.35,
+            "y": 184,
+            "color": "#e77e22",
+            "tx": 887.35,
+            "ty": 152,
+            "size": 24,
+            "anchor": "end",
+            "lines": [
+              "北海"
+            ],
+            "query": "北海 黄山",
+            "geo": {
+              "lat": 30.15,
+              "lng": 118.18
+            },
+            "days": [
+              2
+            ]
+          },
+          {
+            "id": "yg",
+            "x": 1002.42,
+            "y": 306.04,
+            "color": "#e77e22",
+            "tx": 864.42,
+            "ty": 218.04,
+            "size": 24,
+            "anchor": "end",
+            "lines": [
+              "云谷索道"
+            ],
+            "query": "云谷索道 黄山",
+            "geo": {
+              "lat": 30.12,
+              "lng": 118.19
+            },
+            "days": [
+              2
+            ]
+          },
+          {
+            "id": "xd",
+            "x": 597.85,
+            "y": 777.6,
+            "color": "#e77e22",
+            "tx": 519.85,
+            "ty": 715.6,
+            "size": 24,
+            "anchor": "end",
+            "lines": [
+              "西递"
+            ],
+            "query": "西递 黄山",
+            "geo": {
+              "lat": 29.9,
+              "lng": 117.99
+            },
+            "days": [
+              2,
+              3
+            ]
+          },
+          {
+            "id": "lc",
+            "x": 520.26,
+            "y": 576,
+            "color": "#618344",
+            "tx": 658.26,
+            "ty": 488,
+            "size": 24,
+            "anchor": "start",
+            "lines": [
+              "卢村"
+            ],
+            "query": "卢村 黄山",
+            "geo": {
+              "lat": 29.99,
+              "lng": 117.95
+            },
+            "days": [
+              3
+            ]
+          }
+        ],
+        "overviewPlaceIds": [
+          "bns",
+          "lvrao",
+          "qk",
+          "nd",
+          "yp",
+          "gmd",
+          "bh",
+          "yg",
+          "xd",
+          "lc"
+        ],
+        "dailyLayouts": {
+          "1": {
+            "places": [
+              "bns",
+              "lvrao"
+            ],
+            "labels": {
+              "bns": {
+                "x": 1211.74,
+                "y": 790.4,
+                "anchor": "start"
+              },
+              "lvrao": {
+                "x": 982.48,
+                "y": 773.74,
+                "anchor": "end"
+              }
+            },
+            "transport": [
+              {
+                "items": [],
+                "x": 1097.11,
+                "y": 814.07
+              }
+            ]
+          },
+          "2": {
+            "places": [
+              "lvrao",
+              "qk",
+              "nd",
+              "yp",
+              "gmd",
+              "bh",
+              "yg",
+              "xd"
+            ],
+            "labels": {
+              "lvrao": {
+                "x": 982.48,
+                "y": 773.74,
+                "anchor": "end"
+              },
+              "qk": {
+                "x": 923.69,
+                "y": 623.91,
+                "anchor": "end"
+              },
+              "nd": {
+                "x": 1072.89,
+                "y": 290.38,
+                "anchor": "start"
+              },
+              "yp": {
+                "x": 1043.33,
+                "y": 383.95,
+                "anchor": "start"
+              },
+              "gmd": {
+                "x": 1043.72,
+                "y": 175.75,
+                "anchor": "start"
+              },
+              "bh": {
+                "x": 887.35,
+                "y": 152,
+                "anchor": "end"
+              },
+              "yg": {
+                "x": 864.42,
+                "y": 218.04,
+                "anchor": "end"
+              },
+              "xd": {
+                "x": 519.85,
+                "y": 715.6,
+                "anchor": "end"
+              }
+            },
+            "transport": [
+              {
+                "items": [],
+                "x": 1008.09,
+                "y": 745.83
+              },
+              {
+                "items": [],
+                "x": 968.29,
+                "y": 532.14
+              },
+              {
+                "items": [],
+                "x": 920.11,
+                "y": 330.16
+              },
+              {
+                "items": [],
+                "x": 958.53,
+                "y": 244.85
+              },
+              {
+                "items": [],
+                "x": 965.54,
+                "y": 195.88
+              },
+              {
+                "items": [],
+                "x": 960.88,
+                "y": 245.02
+              },
+              {
+                "items": [],
+                "x": 800.13,
+                "y": 541.82
+              }
+            ]
+          },
+          "3": {
+            "places": [
+              "lc",
+              "xd",
+              "bns"
+            ],
+            "labels": {
+              "lc": {
+                "x": 658.26,
+                "y": 488,
+                "anchor": "start"
+              },
+              "xd": {
+                "x": 519.85,
+                "y": 715.6,
+                "anchor": "end"
+              },
+              "bns": {
+                "x": 1211.74,
+                "y": 790.4,
+                "anchor": "start"
+              }
+            },
+            "transport": [
+              {
+                "items": [],
+                "x": 559.06,
+                "y": 676.8
+              },
+              {
+                "items": [],
+                "x": 888.8,
+                "y": 800
+              }
+            ]
+          }
+        }
+      }
+    ]
+  }
+}
